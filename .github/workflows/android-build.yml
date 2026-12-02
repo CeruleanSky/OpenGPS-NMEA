@@ -36,7 +36,7 @@ jobs:
         uses: subosito/flutter-action@v2
         with:
           channel: 'stable'          # matches "Flutter 3.x stable"
-          # flutter-version: '3.27.0'  # optional: pin exact version if you want
+          flutter-version: '3.47.0'  # optional: pin exact version if you want
           cache: true                # caches Flutter SDK + ~/.pub-cache
           # pub-cache: true          # already enabled by default when cache: true
 
